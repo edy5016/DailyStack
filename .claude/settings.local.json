@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(cp -r /c/Dev/Cursor/workspace_claude/DailyStack-temp/* /c/Dev/Cursor/workspace_claude/DailyStack/)",
+      "Bash(cp /c/Dev/Cursor/workspace_claude/DailyStack-temp/.gitignore /c/Dev/Cursor/workspace_claude/DailyStack/)",
+      "Bash(rm -rf /c/Dev/Cursor/workspace_claude/DailyStack-temp)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
